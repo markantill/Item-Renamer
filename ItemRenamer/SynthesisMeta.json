@@ -1,0 +1,13 @@
+{
+  "Nickname": "ItemRenamer",
+  "Visibility": "Visible",
+  "OneLineDescription": "Rename items via configurable glob rules",
+  "LongDescription": "Applies an ordered list of glob-based rename rules to inventory item names (Weapons, Armor, Ammo, Books, Potions, Ingredients, Misc, Keys, Soul Gems, Scrolls).\n\nRule semantics:\n- `*` in the Match pattern is a wildcard that captures any text.\n- `*` in the Replace string substitutes the captured groups positionally.\n- Trailing captures with no `*` slot in the Replace string are appended at the end.\n- Matching is case-sensitive and anchored to the full item name.\n\nExamples:\n- `\"DD - *\" -> \"\"` removes the `DD - ` prefix from any item name.\n- `\"my cool sword\" -> \"My Cool Sword\"` renames the specific item.\n\nA Plugins glob list can restrict rules to records whose winning override comes from matching plugins. Leave empty to apply to all loaded plugins.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [],
+  "TargetedReleases": [
+    "SkyrimSE",
+    "SkyrimVR",
+    "SkyrimLE"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "Plugins": [
+    "*.esp"
+  ],
+  "Rules": [
+    { "Match": "DD - *", "Replace": "" },
+    { "Match": "my cool sword", "Replace": "My Cool Sword" }
+  ]
+}
